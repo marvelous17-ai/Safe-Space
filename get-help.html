@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Help | SafeSpace</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html"><img src="images/logo.png" alt="SafeSpace Logo" class="logo" /></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="get-help.html" class="active">Get Help</a>
+      </nav>
+      <button id="darkModeToggle" class="dark-toggle">🌓</button>
+    </div>
+  </header>
+
+  <section class="get-help">
+    <div class="container">
+      <h2>Talk to a Professional</h2>
+      <p>Select a trusted expert and request help confidentially.</p>
+
+      <div class="professionals-grid">
+        <!-- Card 1 -->
+        <div class="professional-card">
+          <img src="images/doctor.jpg" alt="Dr. Grace" />
+          <h3>Dr. Grace Nwankwo</h3>
+          <p>Clinical Psychologist</p>
+          <button class="request-btn" data-specialty="depression">Request Help</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="professional-card">
+          <img src="images/lawyer.jpg" alt="Barr. James" />
+          <h3>Barr. James Ajayi</h3>
+          <p>Human Rights Lawyer</p>
+          <button class="request-btn" data-specialty="abuse">Request Help</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="professional-card">
+          <img src="images/counselor.jpg" alt="Mrs. Kemi" />
+          <h3>Mrs. Kemi Ojo</h3>
+          <p>Rehab Counselor</p>
+          <button class="request-btn" data-specialty="addiction">Request Help</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Help Form Modal -->
+  <div class="help-modal" id="helpModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h3>Request Help</h3>
+      <form id="helpForm">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <select required>
+          <option value="">Select Issue</option>
+          <option value="depression">Depression</option>
+          <option value="abuse">Abuse</option>
+          <option value="addiction">Addiction</option>
+        </select>
+        <textarea placeholder="Briefly describe your issue..." required></textarea>
+        <button type="submit" class="btn secondary">Send Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Chat Box -->
+  <div id="chatBox" class="chat-box">
+    <div class="chat-header">
+      <strong>Anonymous Chat</strong>
+      <span id="closeChat" class="close-chat">✖</span>
+    </div>
+    <div id="chatMessages" class="chat-messages"></div>
+    <form id="chatForm" class="chat-form">
+      <input type="text" id="chatInput" placeholder="Type your message..." required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <!-- Chat Button -->
+  <button id="openChatBtn" class="chat-toggle">💬 Chat</button>
+
+  <script src="js/get-help.js"></script>
+</body>
+</html>

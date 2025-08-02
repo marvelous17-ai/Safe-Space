@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Resources - SafeSpace</title>
+     <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <!-- Resources Section -->
+<section class="resources">
+  <div class="container">
+    <h2>Helpful Resources</h2>
+    <p>Search or explore categories to find the right tools, articles, and hotlines.</p>
+
+    <!-- Search Bar -->
+    <input
+      type="text"
+      id="searchBar"
+      placeholder="Search for depression, abuse, addiction..."
+      class="search-bar"
+    />
+
+    <!-- Category Filters -->
+    <div class="categories">
+      <button class="category-btn active" data-category="all">All</button>
+      <button class="category-btn" data-category="depression">Depression</button>
+      <button class="category-btn" data-category="abuse">Abuse</button>
+      <button class="category-btn" data-category="addiction">Addiction</button>
+    </div>
+
+    <!-- Resource Cards -->
+    <div class="resource-grid" id="resourceList">
+      <!-- These will be dynamically filtered -->
+      <div class="resource-card" data-category="depression">
+        <h3>Mental Health Toolkit</h3>
+        <p>A free PDF with grounding techniques, breathing exercises, and journaling prompts.</p>
+        <a href="pdfs/mental-health-toolkit.pdf" download class="btn secondary">Download PDF</a>
+      </div>
+
+      <div class="resource-card" data-category="abuse">
+        <h3>Domestic Abuse Hotlines</h3>
+        <p><strong>Mental Health Line:</strong> 0809 111 6263<br/><strong>Abuse Hotline:</strong> 0800 033 3333</p>
+      </div>
+
+      <div class="resource-card" data-category="addiction">
+        <h3>Addiction Recovery Guide</h3>
+        <p>Learn how to find support groups, detox programs, and self-help tools.</p>
+        <a href="pdfs/addiction-guide.pdf" download class="btn secondary">Download PDF</a>
+      </div>
+
+      <div class="resource-card" data-category="abuse">
+        <h3>Abuse Recovery Workbook</h3>
+        <p>Guided workbook for those recovering from physical or emotional abuse.</p>
+        <a href="pdfs/abuse-recovery.pdf" download class="btn secondary">Download PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script src="js/resources.js"></script>
+</body>
+</html>
